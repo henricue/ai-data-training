@@ -1,8 +1,5 @@
 # Uhkamallinnus
 
-Uhkamallinnus vastaa neljään kysymykseen. Kopioi pohja jokaista mallinnettua toimeksiantoa
-tai ominaisuutta varten. Ensimmäisenä on esimerkki jo toteutetusta ominaisuudesta.
-
 ## Esimerkki: lajisuodatin URL-parametrilla (backlog 0003)
 
 ### Mitä olemme tekemässä?
@@ -40,9 +37,6 @@ tai ominaisuutta varten. Ensimmäisenä on esimerkki jo toteutetusta ominaisuude
 -
 
 ### Mikä voi mennä pieleen?
-
-Mieti eri rooleista käsin: mitä ilkeämielinen käyttäjä, kehittäjä, ylläpitäjä tai ulkopuolinen
-taho voisi tehdä?
 
 -
 
