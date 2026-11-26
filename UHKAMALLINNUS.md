@@ -1,13 +1,30 @@
 # Uhkamallinnus
 
-Kirjaa tähän uhkamallinnuksen tulos. Yksi osio per mallinnettu toimeksianto.
+Kirjaa tähän uhkamallinnuksen tulos. Kopioi alla oleva osio jokaista mallinnettua
+toimeksiantoa varten.
 
 ## Toimeksianto: <nimi>
 
-**Mitä ollaan tekemässä?**
+### Mitä ollaan tekemässä?
 
-| Ilkeämielinen rooli | Mitä voi tehdä? | Mitä voi seurata? | Miten estetään? |
-|---|---|---|---|
-| esim. käyttäjä | | | |
+-
 
-**Miten kattava arviointi oli?** Mitä jäi miettimättä?
+### Ilkeämielinen rooli
+
+-
+
+### Mitä rooli voi tehdä?
+
+-
+
+### Mitä siitä voi seurata?
+
+-
+
+### Miten seuraukset estetään?
+
+-
+
+### Miten kattava arviointi oli?
+
+-
