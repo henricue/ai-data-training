@@ -5,26 +5,21 @@ toimeksiantoa varten.
 
 ## Toimeksianto: <nimi>
 
-### Mitä ollaan tekemässä?
+### Mitä olemme tekemässä?
 
 -
 
-### Ilkeämielinen rooli
+### Mikä voi mennä pieleen?
+
+Mieti eri rooleista käsin: mitä ilkeämielinen käyttäjä, kehittäjä, ylläpitäjä tai ulkopuolinen
+taho voisi tehdä?
 
 -
 
-### Mitä rooli voi tehdä?
+### Mitä aiomme tehdä asialle?
 
 -
 
-### Mitä siitä voi seurata?
-
--
-
-### Miten seuraukset estetään?
-
--
-
-### Miten kattava arviointi oli?
+### Teimmekö riittävän hyvää työtä?
 
 -
