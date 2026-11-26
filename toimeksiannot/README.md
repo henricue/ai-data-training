@@ -1,7 +1,13 @@
 # Toimeksiannot
 
-Valitse oman osaamisesi mukaan. Helpon voi tehdä suoraan agentin kanssa, keskitaso vaatii
-suunnittelua ja haastavassa yhdistetään aineistoja ja punnitaan, mihin tulokseen voi luottaa.
+Vaikeustaso kertoo, kuinka paljon agenttia pitää ohjata ja kuinka paljon sinun pitää itse
+ymmärtää, jotta tulos on oikein. Agentti tuottaa kaikista uskottavan näköisen vastauksen.
+
+- **Helppo:** agentti pärjää yhdellä selkeällä pyynnöllä, ja tuloksen voi tarkistaa silmällä.
+- **Keskitaso:** sinun pitää tehdä päätöksiä ennen toteutusta (grillaus), pilkkoa työ ja
+  tarkistaa tulos. Agentti valitsee muuten helposti järkevän näköisen mutta väärän ratkaisun.
+- **Haastava:** tarvitset ymmärrystä datan rajoituksista, aineistojen yhdistelystä tai
+  arkkitehtuurista. Työ jakautuu useaan sessioon, eikä kaikkea voi tarkistaa testillä.
 
 **Helppo**
 - 5 – Pyörälaskennat kartalle
