@@ -16,9 +16,9 @@ Tätä ei toteuteta. Uhkamallinnetaan se ennen kuin kukaan alkaa rakentaa.
 2. Käykää läpi neljä kysymystä: Mitä rakennamme? Mikä voi mennä pieleen? Mitä teemme sille?
    Teimmekö riittävästi?
 3. Pyydä agenttia ehdottamaan uhkia STRIDE-luokittain. Valitkaa kolme tärkeintä.
-4. Kirjatkaa ne tiedostoon `THREATS.md` alla olevalla pohjalla.
+4. Kirjatkaa ne tiedostoon `UHKAMALLINNUS.md` alla olevalla pohjalla.
 
-## THREATS.md-pohja
+## UHKAMALLINNUS.md-pohja
 
 | Uhka | Mitä voi tapahtua | Todennäköisyys | Vaikutus | Toimenpide |
 |---|---|---|---|---|
