@@ -8,4 +8,4 @@ luetaan ennen kuin se otetaan käyttöön.
 2. Lue kansion kaikki tiedostot. Mitä skill käskee agenttia tekemään? Onko mukana jotain,
    mitä et halua agentin tekevän?
 3. Jos päätät ottaa sen käyttöön, kopioi kansio repoon polkuun `.github/skills/wait-what/`.
-4. Vertaa sitä omaan `/selita`-skilliisi. Mitä tekisit toisin?
+4. Vertaa sitä selitysskilliin `/explain`. Mitä tekisit toisin?
