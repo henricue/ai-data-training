@@ -13,6 +13,7 @@ tulla pohja myöhemmille kysymyksille, esimerkiksi pyöräilystä ja alueista.
 - Data on päivitetty vuoteen 2025 asti (`data/README.md`).
 - Koordinaatit luetaan (0004); kolmelta riviltä puuttuva koordinaatti ohitetaan. Alueellinen tarkastelu on vielä tekemättä.
 - Luvut on tarkistettu `data/README.md`:n tunnettuja lukuja vasten (0006).
+- Testit ovat kansiossa `tests/`. GitHub ajaa ne jokaiselle pull requestille (`.github/workflows/tests.yml`).
 
 ## Päätökset
 
@@ -24,4 +25,7 @@ tulla pohja myöhemmille kysymyksille, esimerkiksi pyöräilystä ja alueista.
 ## Mistä jatketaan
 
 - Raportti on ajettu uudelleen korjausten jälkeen, ja `public/report.json` on ajan tasalla.
-- Seuraavaksi pyöräilykysymys: backlog 0007–0010 (toimeksianto 1).
+- Testattavia tehtäviä: 0007 (pyöräonnettomuudet vuosittain), 0011 (datan tarkistus),
+  0012 (tunnetut luvut testiksi) ja 0013 (selaintesti, edistyneille). Tee ne testi ensin.
+- Muutokset viedään mainiin pull requestilla, jonka joku muu katselmoi.
+- Pyöräilykysymys jatkuu tehtävistä 0007–0010 (toimeksianto 1).

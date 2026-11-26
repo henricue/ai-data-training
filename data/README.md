@@ -33,6 +33,7 @@ MA;6675802.54;25494566.15;2;2025
 
 - Koko aineistossa 11 504 / 54 496 onnettomuutta (21 %) johti loukkaantumiseen tai kuolemaan.
 - Vuonna 2024 onnettomuuksia oli 755, joista 289 johti loukkaantumiseen tai kuolemaan.
+- Vuonna 2024 pyöräonnettomuuksia (`PP`) oli 93, joista 71 johti loukkaantumiseen tai kuolemaan.
 
 ## Tiedossa olevat rajoitukset
 

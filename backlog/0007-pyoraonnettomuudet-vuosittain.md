@@ -10,4 +10,5 @@ tai kuolemaan.
 
 ## Valmis, kun
 - `report.json` sisältää pyöräonnettomuudet vuosittain.
-- Yhden vuoden luku on tarkistettu käsin datasta.
+- Testi tarkistaa laskennan pienellä testiaineistolla.
+- Vuoden 2024 luvut vastaavat `data/README.md`:n tunnettuja lukuja (93 / 71).
