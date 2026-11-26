@@ -1,4 +1,4 @@
-# Toimeksianto 4: Viikkokooste (uhkamallinnus)
+# Toimeksianto 4: Viikkokooste
 
 **Keneltä:** liikenneturvallisuustiimi
 
@@ -7,19 +7,6 @@
 > esihenkilöille. Palautteet tulevat kaupungin palautelomakkeelta, ja niissä on joskus nimiä ja
 > puhelinnumeroita.
 
-Tätä ei toteuteta. Uhkamallinnetaan se ennen kuin kukaan alkaa rakentaa.
+**Mukana:** projektin data (`data/onnettomuudet.csv`) ja nykyinen raportti (`public/`)
 
-## Tehtävä
-
-1. Pyydä agenttia piirtämään koosteen datavirrat (mermaid): mistä data tulee sisään, missä sitä
-   käsitellään ja minne se lähtee.
-2. Käykää läpi neljä kysymystä: Mitä rakennamme? Mikä voi mennä pieleen? Mitä teemme sille?
-   Teimmekö riittävästi?
-3. Pyydä agenttia ehdottamaan uhkia STRIDE-luokittain. Valitkaa kolme tärkeintä.
-4. Kirjatkaa ne tiedostoon `UHKAMALLINNUS.md` alla olevalla pohjalla.
-
-## UHKAMALLINNUS.md-pohja
-
-| Uhka | Mitä voi tapahtua | Todennäköisyys | Vaikutus | Toimenpide |
-|---|---|---|---|---|
-| | | pieni / keski / suuri | pieni / keski / suuri | lievennä / poista / siirrä / hyväksy |
+**Aikataulu:** ei kiirettä, mutta ennen kuin kukaan alkaa rakentaa, riskit pitää miettiä.
