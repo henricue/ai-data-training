@@ -11,6 +11,8 @@ ymmärtää, jotta tulos on oikein. Agentti tuottaa kaikista uskottavan näköis
 
 **Helppo**
 - 5 – Pyörälaskennat kartalle
+- 9 – Onnettomuudet kartalle
+- 10 – Onnettomuuslajit vuosittain
 
 **Keskitaso**
 - 1 – Onko pyöräily turvallisempaa kuin ennen?
