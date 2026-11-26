@@ -25,7 +25,10 @@ tulla pohja myöhemmille kysymyksille, esimerkiksi pyöräilystä ja alueista.
 ## Mistä jatketaan
 
 - Raportti on ajettu uudelleen korjausten jälkeen, ja `public/report.json` on ajan tasalla.
-- Testattavia tehtäviä: 0007 (pyöräonnettomuudet vuosittain), 0011 (datan tarkistus),
-  0012 (tunnetut luvut testiksi) ja 0013 (selaintesti, edistyneille). Tee ne testi ensin.
+- Uudet ominaisuudet tehdään testi ensin. Valitse toimeksianto (`toimeksiannot/`), rajaa siitä
+  pienin ensimmäinen ominaisuus ja selvitä grillaamalla kolme tärkeintä asiaa ennen testejä.
+  Valmiiksi rajattuja tehtäviä: 0007 (pyöräonnettomuudet vuosittain), 0011 (datan tarkistus),
+  0012 (tunnetut luvut testiksi) ja 0013 (selaintesti, edistyneille).
+- Uhkamallinnukset kirjataan tiedostoon `UHKAMALLINNUS.md`.
 - Muutokset viedään mainiin pull requestilla, jonka joku muu katselmoi.
 - Pyöräilykysymys jatkuu tehtävistä 0007–0010 (toimeksianto 1).

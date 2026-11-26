@@ -1,8 +1,13 @@
 ---
 name: thermonuclear-review
-description: A ruthless review of the project or of the latest changes. Use for /thermonuclear-review.
+description: A ruthless review of the project, the latest changes or a pull request. Use for /thermonuclear-review.
 disable-model-invocation: true
 ---
+
+If the user gives a pull request link or number, review that pull request's changes:
+with the GitHub CLI, `gh pr diff <number>`; with plain git,
+`git fetch origin pull/<number>/head:pr-<number>` and `git diff main...pr-<number>`.
+Check out the branch only if you need to run the code, and switch back afterwards.
 
 Review like a strict senior reviewer who assumes nothing works until it is shown to work.
 Read the files and run the code yourself; do not trust comments, the README or earlier
