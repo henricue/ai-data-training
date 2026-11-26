@@ -1,5 +1,7 @@
 # Toimeksianto 4: Viikkokooste
 
+**Taso:** uhkamallinnus, ei toteuteta
+
 **Keneltä:** liikenneturvallisuustiimi
 
 > Olisi kätevää, jos raportti lähettäisi joka maanantai koosteen: edellisen viikon onnettomuudet

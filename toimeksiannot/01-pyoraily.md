@@ -1,5 +1,7 @@
 # Toimeksianto 1: Onko pyöräily turvallisempaa kuin ennen?
 
+**Taso:** keskitaso
+
 **Keneltä:** kaupungin viestintä
 
 > Moi! Valtuustossa kysyttiin, onko pyöräily Helsingissä nykyään turvallisempaa kuin ennen.

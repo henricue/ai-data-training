@@ -1,5 +1,7 @@
 # Toimeksianto 3: Näkymä asukkaille
 
+**Taso:** haastava
+
 **Keneltä:** asukasyhteistyö
 
 > Asukkaat kyselevät usein oman alueensa onnettomuuksista. Voisiko tästä raportista tehdä

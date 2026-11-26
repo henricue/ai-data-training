@@ -1,5 +1,7 @@
 # Toimeksianto 2: Kymmenen vaarallisinta risteystä
 
+**Taso:** haastava
+
 **Keneltä:** katusuunnittelu
 
 > Ensi vuoden budjettiin pitäisi valita kymmenen vaarallisinta risteystä korjattavaksi.
